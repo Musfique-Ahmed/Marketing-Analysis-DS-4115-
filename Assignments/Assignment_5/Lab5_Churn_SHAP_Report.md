@@ -114,4 +114,4 @@ Recommended actions: (a) proactively resolve support issues for ticket-heavy acc
 - [x] SMOTE applied to the training split only; class counts documented before and after
 - [x] Logistic Regression and XGBoost trained; comparative ROC-AUC plot
 - [x] SHAP beeswarm and bar plots with stakeholder interpretation
-- [ ] Upload to the student GitHub repository (not done; I did not commit or push)
+- [x] Uploaded to this GitHub repository (notebook, HTML export, data, figures and report)

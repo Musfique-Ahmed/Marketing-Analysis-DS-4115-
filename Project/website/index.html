@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TRUSTLAB: label an AI influencer without losing trust</title>
+<meta name="description" content="A decision tool for brands that use AI-generated influencers, built on a 600-person experiment.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="#try">TRUSTLAB</a>
+<nav aria-label="Main"><a href="#try">Try it</a><a href="#curve">Trust curve</a><a href="#planner">Campaign planner</a><a href="#brief">One-page brief</a></nav></div></header>
+<main class="wrap">
+
+<section class="view" id="v-try"><div id="tryBody"></div></section>
+
+<section class="view" id="v-curve" hidden>
+  <h2>The label helps most when people feel little connection</h2>
+  <p class="lead">Six hundred people saw the same sneaker post. Half saw an AI label. The line shows how much the label changed their trust in the brand.</p>
+  <div class="panel stack" style="margin-top:28px">
+    <div id="chart"></div>
+    <div class="field"><label for="cx">Connection score: <span id="cxOut"></span></label><input type="range" id="cx" min="2.5" max="6" step="0.1" value="3.5"></div>
+    <p id="curveRead" aria-live="polite"></p>
+  </div>
+  <div class="split" style="margin-top:36px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+    <div class="stack"><h3>What this means</h3><p id="meaning"></p><p><b>Always show the label.</b> Hiding it from loyal fans would add only 0.03 points of trust in this data, and it would keep them in the dark.</p></div>
+    <div class="stack"><h3>What we cannot say</h3><p>We found no clear change in purchase intention. The study used one made-up brand and adults in Saudi Arabia. Connection was measured after the post, so it may not be the cause.</p></div>
+  </div>
+  <details style="margin-top:30px"><summary>See the numbers behind the dots</summary><div id="binTable"></div></details>
+</section>
+
+<section class="view" id="v-planner" hidden>
+  <h2>Plan a campaign with an AI influencer</h2>
+  <p class="lead">Ask some followers two questions, enter the average, and see what to expect.</p>
+  <div class="planner">
+    <form class="panel stack" id="plan" novalidate>
+      <div class="field"><label for="score">Average connection score: <span id="scoreOut"></span></label><input type="range" id="score" min="1" max="7" step="0.1" value="3.6">
+        <details class="small"><summary>The two questions to ask</summary><p>Answers go from 1 (strongly disagree) to 7 (strongly agree). Average both answers over everyone you ask.</p><ol><li>Her content makes me feel comfortable, almost as if I were with a friend.</li><li>When she expresses an emotion or opinion, I can usually understand what is behind it.</li></ol></details></div>
+      <div class="field"><label for="asked">Followers you asked</label><input type="number" id="asked" min="1" step="1" value="50"></div>
+      <div class="two"><div class="field"><label for="budget">Campaign cost (৳)</label><input type="number" id="budget" min="0" value="100000"></div>
+      <div class="field"><label for="margin">Profit per sale (৳)</label><input type="number" id="margin" min="1" value="500"></div></div>
+      <div class="field"><label for="reach">People who will see it</label><input type="number" id="reach" min="1" value="50000"></div>
+      <div class="two"><div class="field"><label for="rlo">Lowest buying rate (%)</label><input type="number" id="rlo" min="0" max="100" step="0.1" value="0.3"></div>
+      <div class="field"><label for="rhi">Highest buying rate (%)</label><input type="number" id="rhi" min="0" max="100" step="0.1" value="0.8"></div></div>
+      <div class="field assume"><label for="pass">Extra sales for each extra trust point (%)</label><input type="number" id="pass" min="0" max="100" value="0">
+        <p class="small">This is your guess. Our data does not show that the label changes sales, so it starts at 0.</p></div>
+      <p class="small">The money figures are examples. Replace them with your own.</p>
+      <p class="err" id="planErr" role="alert"></p>
+    </form>
+    <div class="stack" id="planOut">
+      <div class="verdict" id="verdict" aria-live="polite"></div>
+      <div class="panel stack"><h3>Will it pay for itself?</h3><dl class="facts" id="money"></dl><div id="hist"></div><p class="small" id="histNote"></p></div>
+      <a class="btn" href="#brief">Make the one-page brief</a>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-brief" hidden>
+  <div class="noprint"><h2>One-page brief</h2><p class="lead">Filled in from your campaign plan. Add a name, then save it as a PDF.</p>
+  <div class="row" style="margin-top:20px"><div class="field" style="flex:0 1 300px"><label for="bname">Brand or campaign name</label><input type="text" id="bname" maxlength="60" value="NOVA sneakers"></div><button class="btn" id="print" style="align-self:end">Print or save as PDF</button></div></div>
+  <article class="sheet" id="sheet"></article>
+</section>
+</main>
+<footer><div class="wrap small"><p>DS 4115 Marketing Analytics, United International University, Fall 2026. MIRA and NOVA are fictional. Data: <a href="https://doi.org/10.17632/ks69yfk5by.1">Elshanhaby et al. (2026)</a>, CC BY 4.0. The MIRA picture is our own illustration, not the image used in the study.</p></div></footer>
+<script src="results.js"></script><script src="shared.js"></script><script src="qrcode.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Illustration of MIRA, an AI-generated influencer, holding up a NOVA sneaker">
+<rect width="480" height="480" fill="#C9BEFA"/>
+<circle cx="250" cy="205" r="170" fill="#B3A3F6"/>
+<path d="M150 210c-8-95 40-150 105-150s112 52 104 150c-3 40 6 70 14 98H136c10-30 17-58 14-98z" fill="#3A2459"/>
+<path d="M222 262h66v62c0 22-66 22-66 0z" fill="#D99A78"/>
+<path d="M95 480c4-92 48-134 127-150 10 24 56 24 66 0 79 16 123 58 127 150z" fill="#241B3A"/>
+<path d="M222 318c-16 4-24 8-30 14 20 40 106 40 126 0-6-6-14-10-30-14-10 26-56 26-66 0z" fill="#6B4DE6"/>
+<path d="M186 172c0-52 28-78 69-78s69 26 69 78c0 62-30 106-69 106s-69-44-69-106z" fill="#EDB592"/>
+<path d="M180 190c-6-70 30-110 80-108 48 2 76 36 70 104-14-20-26-38-34-58-26 22-66 34-98 34-8 8-14 16-18 28z" fill="#4B2F73"/>
+<path d="M205 178q15-9 30 0M275 178q15-9 30 0" fill="none" stroke="#3A2459" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="221" cy="197" rx="7" ry="9" fill="#241B3A"/><ellipse cx="290" cy="197" rx="7" ry="9" fill="#241B3A"/>
+<circle cx="223" cy="194" r="2.4" fill="#fff"/><circle cx="292" cy="194" r="2.4" fill="#fff"/>
+<path d="M255 200l-5 24q5 4 11 1" fill="none" stroke="#C98663" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 243q22 20 43 0-21 6-43 0z" fill="#B5434A" stroke="#B5434A" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="206" cy="225" r="10" fill="#E89B80" opacity=".6"/><circle cx="305" cy="225" r="10" fill="#E89B80" opacity=".6"/>
+<circle cx="184" cy="228" r="6" fill="#FFD84A"/><circle cx="327" cy="228" r="6" fill="#FFD84A"/>
+<g transform="translate(96 322) rotate(-9 150 70)">
+<path d="M22 28c20 10 42 8 62-8 10-6 20-2 26 6 24 32 56 48 104 54 32 4 52 16 54 38H20c-6-30-6-62 2-90z" fill="#fff"/>
+<path d="M22 28c20 10 42 8 62-8 4-3 9-4 13-3-6 40-34 62-81 62 0-18 2-35 6-51z" fill="#FFD84A"/>
+<path d="M214 80c32 4 52 16 54 38h-76c0-18 8-32 22-38z" fill="#E0601F"/>
+<path d="M66 100c40 2 72-10 92-34l14 8c-20 32-58 46-108 42z" fill="#6B4DE6"/>
+<path d="M112 44l22-12M126 57l22-12M142 68l20-13" stroke="#241B3A" stroke-width="6" stroke-linecap="round"/>
+<path d="M14 116h258c8 0 8 26-6 26H24c-12 0-16-26-10-26z" fill="#fff" stroke="#D9D4EE" stroke-width="3"/>
+<path d="M18 132h252" stroke="#E0601F" stroke-width="6"/>
+</g>
+<path d="M330 430c-6-26 8-44 28-50 14-4 22 6 14 14 14-2 18 12 8 18 10 4 8 18-4 20l-22 48h-40z" fill="#EDB592"/>
+</svg>

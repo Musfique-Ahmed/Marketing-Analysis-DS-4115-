@@ -3,30 +3,48 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TRUSTLAB: label an AI influencer without losing trust</title>
-<meta name="description" content="A decision tool for brands that use AI-generated influencers, built on a 600-person experiment.">
+<meta name="description" content="AI agents check and fix ads that use AI-generated influencers, backed by a 600-person experiment.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="#try">TRUSTLAB</a>
-<nav aria-label="Main"><a href="#try">Try it</a><a href="#curve">Trust curve</a><a href="#planner">Campaign planner</a><a href="#brief">One-page brief</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="#check">TRUSTLAB</a>
+<nav aria-label="Main"><a href="#check">Check my ad</a><a href="#ask">Ask TRUSTLAB</a><a href="#study">Our study</a><a href="#planner">Campaign planner</a><a href="#try">Try it</a></nav></div></header>
 <main class="wrap">
 
-<section class="view" id="v-try"><div id="tryBody"></div></section>
-
-<section class="view" id="v-curve" hidden>
-  <h2>The label helps most when people feel little connection</h2>
-  <p class="lead">Six hundred people saw the same sneaker post. Half saw an AI label. The line shows how much the label changed their trust in the brand.</p>
-  <div class="panel stack" style="margin-top:28px">
-    <div id="chart"></div>
-    <div class="field"><label for="cx">Connection score: <span id="cxOut"></span></label><input type="range" id="cx" min="2.5" max="6" step="0.1" value="3.5"></div>
-    <p id="curveRead" aria-live="polite"></p>
+<section class="view" id="v-check">
+  <div class="noprint"><h1 class="mid">Check your AI influencer ad before you post it</h1>
+  <p class="lead">Upload a picture or video ad. Our AI agents find what is missing, check it against platform rules, and give you a corrected version.</p></div>
+  <div class="checker">
+    <form class="panel stack noprint" id="adForm" novalidate>
+      <label class="drop" id="drop" for="pic"><input type="file" id="pic" accept="image/*,video/*"><span id="dropText"><b>Choose a picture or video</b><br>or drop it here</span></label>
+      <p class="small" id="fileNote" hidden></p>
+      <div class="field" id="saidBox" hidden><label for="said">What does she say in the video?</label><textarea id="said" rows="2" maxlength="1200" placeholder="Type the spoken words. We cannot hear the video."></textarea></div>
+      <div class="field"><label for="cap">Caption</label><textarea id="cap" rows="3" maxlength="1200" placeholder="Paste the caption here"></textarea></div>
+      <div class="two"><div class="field"><label for="who">Influencer name</label><input type="text" id="who" maxlength="40" value="MIRA"></div><div class="field"><label for="br">Brand</label><input type="text" id="br" maxlength="60" value="NOVA"></div></div>
+      <label class="tick"><input type="checkbox" id="human"> A real person checks every post before it goes out</label>
+      <label class="tick"><input type="checkbox" id="partner"> The post uses the platform's paid partnership label</label>
+      <details><summary>More options</summary>
+        <div class="field"><label for="typed">Words on the picture or video, if we miss them</label><input type="text" id="typed" maxlength="400"></div>
+        <div class="field"><label for="conn">Average connection score, if you have asked followers (1 to 7)</label><input type="number" id="conn" min="1" max="7" step="0.1"></div>
+      </details>
+      <fieldset class="engine"><legend>Which AI should do the work?</legend><div id="engines"></div></fieldset>
+      <p class="err" id="adErr" role="alert"></p>
+      <div class="row"><button class="btn" id="adGo">Check my ad</button><button class="btn quiet" type="button" id="adDemo">Use our example ad</button></div>
+    </form>
+    <div id="adOut" aria-live="polite"></div>
   </div>
-  <div class="split" style="margin-top:36px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
-    <div class="stack"><h3>What this means</h3><p id="meaning"></p><p><b>Always show the label.</b> Hiding it from loyal fans would add only 0.03 points of trust in this data, and it would keep them in the dark.</p></div>
-    <div class="stack"><h3>What we cannot say</h3><p>We found no clear change in purchase intention. The study used one made-up brand and adults in Saudi Arabia. Connection was measured after the post, so it may not be the cause.</p></div>
-  </div>
-  <details style="margin-top:30px"><summary>See the numbers behind the dots</summary><div id="binTable"></div></details>
 </section>
+
+<section class="view" id="v-ask" hidden>
+  <h2>Ask TRUSTLAB</h2><p class="lead">Ask about labels, platform rules or our study. Answers use only our results and saved rules.</p>
+  <div class="chatbox panel"><div id="talk" aria-live="polite"></div><div class="chips" id="chips"></div>
+  <form id="askForm" class="row"><input type="text" id="askText" maxlength="600" aria-label="Your question" placeholder="Type a question in English or Bangla"><button class="btn" id="askGo">Ask</button></form></div>
+  <p class="small">The chat can make mistakes. Check the sources under each answer. This is not legal advice.</p>
+</section>
+
+<section class="view" id="v-study" hidden><div id="study"></div></section>
+
+<section class="view" id="v-try" hidden><div id="tryBody"></div></section>
 
 <section class="view" id="v-planner" hidden>
   <h2>Plan a campaign with an AI influencer</h2>
@@ -61,5 +79,5 @@
 </section>
 </main>
 <footer><div class="wrap small"><p>DS 4115 Marketing Analytics, United International University, Fall 2026. MIRA and NOVA are fictional. Data: <a href="https://doi.org/10.17632/ks69yfk5by.1">Elshanhaby et al. (2026)</a>, CC BY 4.0. The MIRA picture is our own illustration, not the image used in the study.</p></div></footer>
-<script src="results.js"></script><script src="shared.js"></script><script src="qrcode.js"></script><script src="app.js"></script>
+<script src="results.js"></script><script src="study.js"></script><script src="model.js"></script><script src="vendor/echarts.min.js"></script><script src="shared.js"></script><script src="qrcode.js"></script><script src="example.js"></script><script src="study-page.js"></script><script src="check.js"></script><script src="app.js"></script>
 </body></html>

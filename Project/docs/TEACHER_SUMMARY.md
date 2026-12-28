@@ -6,7 +6,7 @@
 
 1. Analysed a public experiment with 600 adults in Saudi Arabia. Half saw an AI label.
 2. Found that the label raised brand trust slightly on average (+0.20 on a 1 to 7 scale). It helped most among people who felt little connection to the influencer.
-3. Built a website where a brand enters a two-question score and its costs, and gets a recommendation and a one-page brief.
+3. Built a website that checks an ad with three AI agents and gives a corrected version. It also has a chat, an interactive dashboard of our study, and a campaign planner. The AI runs on our own computer.
 4. Prepared our own survey. It is not collecting answers yet.
 
 **Course methods used:** data checks, exploratory analysis, A/B testing with correction for several tests, regression, structural equation model, K-Means, logistic regression, power analysis, Monte Carlo simulation.

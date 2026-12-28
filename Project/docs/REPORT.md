@@ -48,10 +48,17 @@ So a brand should always label, and should measure connection instead of guessin
 
 | Screen | What it does |
 |---|---|
+| Check my ad | Finds missing labels and false claims in a picture or video ad, compares it with platform rules, and returns a corrected picture and caption |
+| Ask TRUSTLAB | Answers questions using only our results and saved rules, and shows its sources |
+| Our study | An interactive dashboard that explains every result in this report |
+| Campaign planner | Turns a connection score and costs into a recommendation, a break-even point, 10,000 simulated outcomes and a one-page brief |
 | Try it | A visitor sees the ad as a customer and gets a connection score |
-| Trust curve | Shows where the label helps or may hurt, with uncertainty |
-| Campaign planner | Turns a connection score and costs into a recommendation, a break-even point and 10,000 simulated outcomes |
-| One-page brief | A printable summary for a manager |
+
+**How the ad check works.** Three AI agents do the language work. The Inspector finds the label and claims, the Writer rewrites the caption, and the Critic checks the result and can send it back. Three other steps use no generative AI: a text reader, a fixed list of rules, and our trust model from section 4. The label wording is fixed too. Code checks that every quoted claim is in the ad, that offer codes stay and that no new number appears.
+
+**Which AI.** The agents use Qwen4 35B on our own computer, so checks are free and ads stay private. A paid Claude option is built in but switched off, and we have not tested it. We did not train either model.
+
+**Not measured yet.** We do not know how often the agents are right. We plan to label 30 ads by hand and compare the answers.
 
 The money part uses only the numbers the user types in. By default it assumes the label does not change sales, because our data does not show that it does.
 

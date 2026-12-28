@@ -6,9 +6,9 @@
 
 **0:45 Problem.** New York already requires a notice for AI performers in ads. The EU has labelling rules and India has drafted some. Brands will have to label. Nobody tells them what happens to trust.
 
-**1:30 Finding.** Open *Trust curve*. "In a 600-person experiment, the label raised trust slightly. The average hides the real story. It helped people who feel little connection to her. Among her closest fans, it may hurt." Drag the slider.
+**1:30 Finding.** Open *Our study*, then *Our main finding*. "In a 600-person experiment, the label raised trust slightly. The average hides the real story. It helped people who feel little connection to her. Among her closest fans, it may hurt." Drag the slider.
 
-**2:30 Tool.** Open *Campaign planner*. Move the score from 3.6 to 5.5 and let them see the advice change. "The advice is never to hide the label. It is how carefully to explain it."
+**2:30 Tool.** Open *Check my ad* and press *Use our example ad*. While the agents work, say: "Three AI agents find the problem, write a fix and check it. The rules and the trust numbers do not come from AI. They come from saved rules and our study." Show the before and after pictures.
 
 **3:30 Honesty.** "We tested whether age, gender or platform could find the right audience. They could not. So we do not sell that. Two questions do the job."
 
@@ -17,6 +17,18 @@
 **4:45 Close.** "The AI label is coming. TRUSTLAB helps brands use it without losing trust." Hand over the printed brief.
 
 ## Likely questions
+
+**Is this just ChatGPT with a nice page?**
+No. AI does three of the six steps: finding claims, writing and checking. The label wording and rules are fixed, and the trust estimate comes from our own model on 600 people. Code also blocks new numbers and lost offer codes.
+
+**Which AI do you use?**
+Qwen4 35B, running on our own laptop, so it is free and the ad stays private. A paid Claude option is built in but switched off.
+
+**How accurate are the agents?**
+We have not measured it yet. We plan to label 30 ads by hand and compare. *(Add the result here when you have it.)*
+
+**Did you use deep learning?**
+Not for the study. The study uses regression, a structural equation model, K-Means, logistic regression and random forest. The ad checker uses a ready-made language model. We did not train it.
 
 **Isn't this just someone else's dataset?**
 Yes, and we credit it. Its authors proposed the general model. We added where the effect changes, a test of whether demographics help, a two-question check, and the decision tool. We also designed our own survey.
@@ -47,6 +59,7 @@ The user types them in. The simulation shows what those numbers imply. It is not
 
 ## On the day
 
-- Open `website/index.html` from a laptop folder as a backup. It works without internet.
+- Start the server 10 minutes early and run one check, so the local AI is warm. No internet is needed.
+- Backup: open `website/index.html` from the folder. *Use our example ad* then shows a saved real check.
 - Print two copies of the brief.
 - Keep the judge demo separate from the survey. Judge answers are never saved.

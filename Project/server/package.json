@@ -1,0 +1,12 @@
+{
+  "name": "trustlab-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test \"*.test.mjs\" \"../tests/*.test.mjs\""
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
